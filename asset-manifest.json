@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/horloge/static/css/main.d8960636.css",
+    "main.js": "/horloge/static/js/main.4032d10f.js",
+    "static/js/453.9fef6ed4.chunk.js": "/horloge/static/js/453.9fef6ed4.chunk.js",
+    "index.html": "/horloge/index.html",
+    "main.d8960636.css.map": "/horloge/static/css/main.d8960636.css.map",
+    "main.4032d10f.js.map": "/horloge/static/js/main.4032d10f.js.map",
+    "453.9fef6ed4.chunk.js.map": "/horloge/static/js/453.9fef6ed4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d8960636.css",
+    "static/js/main.4032d10f.js"
+  ]
+}
